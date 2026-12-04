@@ -2,7 +2,7 @@
 
 A web app for Delhi NCR that helps you design a bouquet around your girlfriend's preferences, learn what she actually liked, and get seasonal suggestions.
 
-**Live:** https://booking-next-door-bnd.netlify.app
+**Live:** https://bouquetnextdoor.in
 
 ## What it does
 - **Her profile:** favourite colours and flowers, flowers to avoid, vibe.
